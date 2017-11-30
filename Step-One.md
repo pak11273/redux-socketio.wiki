@@ -9,7 +9,7 @@ You will need to have an instance of socket.io on the client side.  We will be u
           // index.js
 
 
-An example client file:
+An example client:
 
 ```javascript
 import io from 'socket.io-client'
