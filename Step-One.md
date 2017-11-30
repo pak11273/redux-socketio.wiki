@@ -1,6 +1,6 @@
 # This page will describe how the middleware might be used.
 
-You will need to have an instance of socket.io on the client side.  We will be using the npm module socket.io-client to create one and the following client.  This could probably go under your services layer in your app.  Here is what that could look like:
+You will need to have an instance of socket.io on the client side.  We will be using the npm module **socket.io-client** to create one and the following client.  This could probably go under your services layer in your app.  Here is what that could look like:
 
     // app root
 
@@ -64,5 +64,3 @@ class socketAPI {
 
 export default socketAPI
 ```
-
-hello world
