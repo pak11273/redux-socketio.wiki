@@ -4,7 +4,7 @@ Wherever you create your store include the client.  This is where we will instan
 
     // app root
     // services
-       // socketClient
+       // socketio
           // index.js
     // store.js
 
