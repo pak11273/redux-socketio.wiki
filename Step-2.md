@@ -14,7 +14,6 @@ import Socket from './services/socketio/index.js'
 import {createStore, applyMiddleware, compose} from 'redux'
 import ioMiddleware from 'redux-socketio'
 const SocketClient = new Socket()
-SocketClient.connect()
 
 const store = createStore(
     ... 
