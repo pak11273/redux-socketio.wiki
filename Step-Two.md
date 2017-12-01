@@ -18,7 +18,7 @@ import ioMiddleware from 'redux-socketio'
 
 const store = createStore(
     ... 
-    applyMiddleware(ioMiddleware(SocketMgr))
+    applyMiddleware(ioMiddleware(SocketClient))
     ... 
 )
 
