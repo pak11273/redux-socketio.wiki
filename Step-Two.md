@@ -3,12 +3,16 @@
 Wherever you create your store include the client.  This is where we will instantiate the client and pass it in the middleware.
 
     // app root
+    // services
+       // socketClient
+          // index.js
     // store.js
 
-
-
 ````javascript
-import socketClient from './socketClient'
-const socketClient = new SocketClient();
+
+// store.js
+import Socket from './services/socketClient/index.js'
+
+const socketClient = new Socket();
 const store = configureStore(initialState, socketClient, apiClient);
 ````
