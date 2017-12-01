@@ -12,9 +12,9 @@ Wherever you create your store include the client.  This is where we will instan
 // store.js
 import Socket from './services/socketClient/index.js'
 import {createStore, applyMiddleware, compose} from 'redux'
-
-const socketClient = new Socket();
 import ioMiddleware from 'redux-socketio'
+const socketClient = new Socket()
+socketClient.connect()
 
 const store = createStore(
     ... 
@@ -22,4 +22,6 @@ const store = createStore(
     ... 
 )
 
+...
+export default store
 ````
