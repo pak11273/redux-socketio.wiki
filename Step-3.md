@@ -45,5 +45,5 @@ export default (state = {}, action = {}) => {
 }
 
 ````
-![image](https://user-images.githubusercontent.com/2309184/33489022-43ba99bc-d678-11e7-911a-c1d69ed791e8.png)
+
 
