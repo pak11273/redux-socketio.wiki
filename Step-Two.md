@@ -8,7 +8,7 @@ Wherever you create your store include the client.  This is where we will instan
 
 
 ````javascript
-import socketClient from './socketClient
+import socketClient from './socketClient'
 const socketClient = new SocketClient();
 const store = configureStore(initialState, socketClient, apiClient);
 ````
