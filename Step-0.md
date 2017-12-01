@@ -1,4 +1,4 @@
-# Create a socket-server 
+# Create a socket.io server 
     // server root
     // server.js
     // config.js
