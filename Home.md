@@ -1,3 +1,3 @@
 Welcome to the redux-socketio wiki!
 
-This is a redux middleware implementation for socket.io.
+This is an example setup for using redux-socketio for a chatroom like app.
