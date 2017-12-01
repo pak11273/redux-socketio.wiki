@@ -1,4 +1,4 @@
-# Create redux store state for socketio
+# Create reducer for socketio
 
     // app root
     // services
