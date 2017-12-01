@@ -17,7 +17,7 @@ import {Component} from 'react'
 
 const socketPath = '/api/socket.io'
 
-class socketAPI {
+class Socket {
   
   connect() {
     this.socket = io()
@@ -62,5 +62,5 @@ class socketAPI {
   }
 }
 
-export default socketAPI
+export default Socket
 ```
