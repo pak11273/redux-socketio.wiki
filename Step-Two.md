@@ -10,7 +10,7 @@ Wherever you create your store include the client.  This is where we will instan
 
 ````javascript
 // store.js
-import Socket from './services/socketClient/index.js'
+import Socket from './services/socketio/index.js'
 import {createStore, applyMiddleware, compose} from 'redux'
 import ioMiddleware from 'redux-socketio'
 const socketClient = new Socket()
