@@ -51,10 +51,17 @@ export default (state = {nsp: []}, action = {}) => {
     case CONNECT_FAIL:
       return {...state, status: 'connection failed'}
     case CONNECT_SUCCESS:
-      let nsp = state.nsp.concat(action.result.nsp)
+      if (_.isEmpty(state.nsp)) {
+        state.nsp.push(action.result.nsp)
+      }
+      state.nsp.map((item, index) => {
+        if (item !== action.result.nsp) {
+          return action.result.nsp
+        }
+        return null
+      })
       return {
         ...state,
-        nsp,
         status: 'connected'
       }
     default:
