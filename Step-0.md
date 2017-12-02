@@ -37,3 +37,5 @@ export default server => {
   })
 }
 ````
+
+On connection to the global namespace we send back an object with the nsp property 'global'.  We will use this property to keep track of what namespaces we are connected to.  
