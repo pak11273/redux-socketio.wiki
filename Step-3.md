@@ -12,37 +12,56 @@
 ````javascript
 
 // types.js
-const LOAD_SOCKET_NSP = 'utter/socketMgr/LOAD_SOCKET_NSP'
+const CONNECT = 'utter/socketio/CONNECT'
+const CONNECT_SUCCESS = 'utter/socketio/CONNECT_SUCCESS'
+const CONNECT_FAIL = 'utter/socketio/CONNECT_FAIL'
 
-export {LOAD_SOCKET_NSP}
-
+export {
+  CONNECT,
+  CONNECT_SUCCESS,
+  CONNECT_FAIL
+}
 
 // action.js
-import {LOAD_SOCKET_NSP} from './types.js'
+import {
+  CONNECT,
+  CONNECT_FAIL,
+  CONNECT_SUCCESS
+} from './types.js'
 
-const loadSocketNsp = socket => {
+const socketConnect = socket => {
   return {
-    type: LOAD_SOCKET_NSP,
-    socket
+    type: 'socket',
+    types: [CONNECT, CONNECT_SUCCESS, CONNECT_FAIL],
+    promise: socket => socket.connect()
   }
 }
 
-export {loadSocketNsp}
-
-
 // reducer.js
-import {LOAD_SOCKET_NSP} from './types.js'
+import {CONNECT, CONNECT_FAIL, CONNECT_SUCCESS} from './types.js'
 
-export default (state = {}, action = {}) => {
+export default (state = {nsp: []}, action = {}) => {
   switch (action.type) {
     case LOAD_SOCKET_NSP:
       return {
         ...state
       }
+    case CONNECT:
+      return {...state, status: 'connecting'}
+    case CONNECT_FAIL:
+      return {...state, status: 'connection failed'}
+    case CONNECT_SUCCESS:
+      let nsp = state.nsp.concat(action.result.nsp)
+      return {
+        ...state,
+        nsp,
+        status: 'connected'
+      }
     default:
       return state
-  }
+    }
 }
+
 
 ````
 
