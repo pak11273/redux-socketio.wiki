@@ -1,4 +1,4 @@
-# Create reducer for socketio
+# Create redux store state for socketio
 
     // app root
     // services
@@ -61,8 +61,7 @@ export default (state = {nsp: []}, action = {}) => {
       return state
     }
 }
-
-
 ````
 
+This is an example of integrating socket.io with redux.  Here is where you will want to create all of your socket logic(ie. connecting, messaging, namespacing).
 
