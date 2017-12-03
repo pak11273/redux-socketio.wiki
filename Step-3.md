@@ -38,6 +38,7 @@ const socketConnect = socket => {
 }
 
 // reducer.js
+import _ from 'lodash'
 import {CONNECT, CONNECT_FAIL, CONNECT_SUCCESS} from './types.js'
 
 export default (state = {nsp: []}, action = {}) => {
